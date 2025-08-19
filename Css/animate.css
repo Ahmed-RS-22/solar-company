@@ -1,0 +1,1476 @@
+/* CSS Animations Library - Comprehensive Collection */
+
+/* ================================
+   FADE ANIMATIONS
+   ================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ================================
+   SLIDE ANIMATIONS
+   ================================ */
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* ================================
+   SCALE/ZOOM ANIMATIONS
+   ================================ */
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes zoomOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes scaleDown {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(0.9);
+  }
+}
+
+/* ================================
+   BOUNCE ANIMATIONS
+   ================================ */
+
+@keyframes bounce {
+  0%,
+  20%,
+  53%,
+  80%,
+  100% {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+    transform: translate3d(0, 0, 0);
+  }
+  40%,
+  43% {
+    animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+    transform: translate3d(0, -30px, 0);
+  }
+  70% {
+    animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+    transform: translate3d(0, -15px, 0);
+  }
+  90% {
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes bounceIn {
+  from,
+  20%,
+  40%,
+  60%,
+  80%,
+  to {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  0% {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  20% {
+    transform: scale3d(1.1, 1.1, 1.1);
+  }
+  40% {
+    transform: scale3d(0.9, 0.9, 0.9);
+  }
+  60% {
+    opacity: 1;
+    transform: scale3d(1.03, 1.03, 1.03);
+  }
+  80% {
+    transform: scale3d(0.97, 0.97, 0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+/* ================================
+   ROTATION ANIMATIONS
+   ================================ */
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(180deg);
+  }
+}
+
+/* ================================
+   SHAKE/WOBBLE ANIMATIONS
+   ================================ */
+
+@keyframes shake {
+  from,
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translate3d(-10px, 0, 0);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translate3d(10px, 0, 0);
+  }
+}
+
+@keyframes wobble {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  15% {
+    transform: translate3d(-25%, 0, 0) rotate3d(0, 0, 1, -5deg);
+  }
+  30% {
+    transform: translate3d(20%, 0, 0) rotate3d(0, 0, 1, 3deg);
+  }
+  45% {
+    transform: translate3d(-15%, 0, 0) rotate3d(0, 0, 1, -3deg);
+  }
+  60% {
+    transform: translate3d(10%, 0, 0) rotate3d(0, 0, 1, 2deg);
+  }
+  75% {
+    transform: translate3d(-5%, 0, 0) rotate3d(0, 0, 1, -1deg);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ================================
+   PULSE/HEARTBEAT ANIMATIONS
+   ================================ */
+
+@keyframes pulse {
+  from {
+    transform: scale3d(1, 1, 1);
+  }
+  50% {
+    transform: scale3d(1.05, 1.05, 1.05);
+  }
+  to {
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.3);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.3);
+  }
+  70% {
+    transform: scale(1);
+  }
+}
+
+/* ================================
+   LOADING ANIMATIONS
+   ================================ */
+
+@keyframes loading {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loadingDots {
+  0%,
+  80%,
+  100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+@keyframes loadingBars {
+  0%,
+  40%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  20% {
+    transform: scaleY(1);
+  }
+}
+
+/* ================================
+   FLIP ANIMATIONS
+   ================================ */
+
+@keyframes flipInX {
+  from {
+    transform: perspective(400px) rotate3d(1, 0, 0, 90deg);
+    animation-timing-function: ease-in;
+    opacity: 0;
+  }
+  40% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -20deg);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: perspective(400px) rotate3d(1, 0, 0, 10deg);
+    opacity: 1;
+  }
+  80% {
+    transform: perspective(400px) rotate3d(1, 0, 0, -5deg);
+  }
+  to {
+    transform: perspective(400px);
+  }
+}
+
+@keyframes flipInY {
+  from {
+    transform: perspective(400px) rotate3d(0, 1, 0, 90deg);
+    animation-timing-function: ease-in;
+    opacity: 0;
+  }
+  40% {
+    transform: perspective(400px) rotate3d(0, 1, 0, -20deg);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: perspective(400px) rotate3d(0, 1, 0, 10deg);
+    opacity: 1;
+  }
+  80% {
+    transform: perspective(400px) rotate3d(0, 1, 0, -5deg);
+  }
+  to {
+    transform: perspective(400px);
+  }
+}
+
+/* ================================
+   UTILITY CLASSES
+   ================================ */
+
+/* Duration utilities */
+.animate-fast {
+  animation-duration: 0.3s;
+}
+.animate-normal {
+  animation-duration: 0.5s;
+}
+.animate-slow {
+  animation-duration: 1s;
+}
+.animate-slower {
+  animation-duration: 2s;
+}
+
+/* Timing function utilities */
+.animate-ease {
+  animation-timing-function: ease;
+}
+.animate-ease-in {
+  animation-timing-function: ease-in;
+}
+.animate-ease-out {
+  animation-timing-function: ease-out;
+}
+.animate-ease-in-out {
+  animation-timing-function: ease-in-out;
+}
+.animate-linear {
+  animation-timing-function: linear;
+}
+
+/* Fill mode utilities */
+.animate-forwards {
+  animation-fill-mode: forwards;
+}
+.animate-backwards {
+  animation-fill-mode: backwards;
+}
+.animate-both {
+  animation-fill-mode: both;
+}
+
+/* Iteration utilities */
+.animate-infinite {
+  animation-iteration-count: infinite;
+}
+.animate-once {
+  animation-iteration-count: 1;
+}
+.animate-twice {
+  animation-iteration-count: 2;
+}
+
+/* Delay utilities */
+.animate-delay-100 {
+  animation-delay: 0.1s;
+}
+.animate-delay-200 {
+  animation-delay: 0.2s;
+}
+.animate-delay-300 {
+  animation-delay: 0.3s;
+}
+.animate-delay-500 {
+  animation-delay: 0.5s;
+}
+
+/* ================================
+   ANIMATION CLASSES
+   ================================ */
+
+/* Fade animations */
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+.fade-out {
+  animation: fadeOut 0.5s ease-out;
+}
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+.fade-in-down {
+  animation: fadeInDown 0.6s ease-out;
+}
+.fade-in-left {
+  animation: fadeInLeft 0.6s ease-out;
+}
+.fade-in-right {
+  animation: fadeInRight 0.6s ease-out;
+}
+
+/* Slide animations */
+.slide-in-up {
+  animation: slideInUp 0.5s ease-out;
+}
+.slide-in-down {
+  animation: slideInDown 0.5s ease-out;
+}
+.slide-in-left {
+  animation: slideInLeft 0.5s ease-out;
+}
+.slide-in-right {
+  animation: slideInRight 0.5s ease-out;
+}
+
+/* Scale/Zoom animations */
+.zoom-in {
+  animation: zoomIn 0.5s ease-out;
+}
+.zoom-out {
+  animation: zoomOut 0.5s ease-out;
+}
+.scale-up {
+  animation: scaleUp 0.3s ease-out;
+}
+.scale-down {
+  animation: scaleDown 0.3s ease-out;
+}
+
+/* Bounce animations */
+.bounce {
+  animation: bounce 1s infinite;
+}
+.bounce-in {
+  animation: bounceIn 0.75s;
+}
+.bounce-in-1:hover {
+  animation: bounceIn 0.75s;
+}
+
+/* Rotation animations */
+.spin {
+  animation: spin 1s linear infinite;
+}
+.spin-reverse {
+  animation: spinReverse 1s linear infinite;
+}
+.rotate {
+  animation: rotate 0.5s ease-in-out;
+}
+
+/* Shake/Wobble animations */
+.shake {
+  animation: shake 0.82s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+.shake:hover {
+  animation: shake 0.82s cubic-bezier(0.36, 0.07, 0.19, 0.97) both infinite;
+}
+.wobble {
+  animation: wobble 1s both;
+}
+.wobble-1:hover {
+  animation: wobble 1s both;
+}
+
+/* Pulse animations */
+.pulse {
+  animation: pulse 2s infinite;
+}
+.heartbeat {
+  animation: heartbeat 1.5s ease-in-out infinite both;
+}
+
+/* Flip animations */
+.flip-in-x {
+  animation: flipInX 0.75s;
+}
+.flip-in-y {
+  animation: flipInY 0.75s;
+}
+
+/* ================================
+   HOVER EFFECTS
+   ================================ */
+.th {
+  transition: transform 0.3s ease !important;
+}
+.hover-scale:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.hover-scale-sm:hover {
+  transform: scale(1.02);
+  transition: transform 0.3s ease;
+}
+
+.hover-scale-lg:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+.hover-rotate:hover {
+  transform: rotate(5deg);
+  transition: transform 0.3s ease;
+}
+.hover-lift {
+  transition: transform 0.3s ease;
+}
+.hover-box:hover {
+  transform: scaleX(1.02) translateY(-8px);
+}
+.hover-lift:hover {
+  transform: translateY(-8px);
+}
+
+.hover-sink:hover {
+  transform: translateY(2px);
+  transition: transform 0.3s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+  transition: box-shadow 0.3s ease;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+
+/* ================================
+   LOADING SPINNERS
+   ================================ */
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f4f6;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  animation: loading 1s linear infinite;
+}
+
+.loading-dots {
+  display: inline-block;
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.loading-dots div {
+  position: absolute;
+  top: 33px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #3b82f6;
+  animation-timing-function: cubic-bezier(0, 1, 1, 0);
+}
+
+.loading-dots div:nth-child(1) {
+  left: 8px;
+  animation: loadingDots 0.6s infinite;
+}
+
+.loading-dots div:nth-child(2) {
+  left: 8px;
+  animation: loadingDots 0.6s infinite;
+  animation-delay: -0.2s;
+}
+
+.loading-dots div:nth-child(3) {
+  left: 32px;
+  animation: loadingDots 0.6s infinite;
+  animation-delay: -0.2s;
+}
+
+.loading-dots div:nth-child(4) {
+  left: 56px;
+  animation: loadingDots 0.6s infinite;
+  animation-delay: -0.4s;
+}
+
+.loading-bars {
+  display: inline-block;
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.loading-bars div {
+  display: inline-block;
+  position: absolute;
+  left: 8px;
+  width: 16px;
+  background: #3b82f6;
+  animation: loadingBars 1.2s cubic-bezier(0, 0.5, 0.5, 1) infinite;
+}
+
+.loading-bars div:nth-child(1) {
+  left: 8px;
+  animation-delay: -0.24s;
+}
+
+.loading-bars div:nth-child(2) {
+  left: 32px;
+  animation-delay: -0.12s;
+}
+
+.loading-bars div:nth-child(3) {
+  left: 56px;
+  animation-delay: 0;
+}
+
+/* ================================
+   SLIDE ANIMATIONS (EXTENDED)
+   ================================ */
+
+@keyframes slideOutUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes slideOutDown {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes slideOutLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* ================================
+   ATTENTION SEEKERS
+   ================================ */
+
+@keyframes flash {
+  from,
+  50%,
+  to {
+    opacity: 1;
+  }
+  25%,
+  75% {
+    opacity: 0;
+  }
+}
+
+@keyframes jello {
+  from,
+  11.1%,
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+  22.2% {
+    transform: skewX(-12.5deg) skewY(-12.5deg);
+  }
+  33.3% {
+    transform: skewX(6.25deg) skewY(6.25deg);
+  }
+  44.4% {
+    transform: skewX(-3.125deg) skewY(-3.125deg);
+  }
+  55.5% {
+    transform: skewX(1.5625deg) skewY(1.5625deg);
+  }
+  66.6% {
+    transform: skewX(-0.78125deg) skewY(-0.78125deg);
+  }
+  77.7% {
+    transform: skewX(0.390625deg) skewY(0.390625deg);
+  }
+  88.8% {
+    transform: skewX(-0.1953125deg) skewY(-0.1953125deg);
+  }
+}
+
+@keyframes rubberBand {
+  from {
+    transform: scale3d(1, 1, 1);
+  }
+  30% {
+    transform: scale3d(1.25, 0.75, 1);
+  }
+  40% {
+    transform: scale3d(0.75, 1.25, 1);
+  }
+  50% {
+    transform: scale3d(1.15, 0.85, 1);
+  }
+  65% {
+    transform: scale3d(0.95, 1.05, 1);
+  }
+  75% {
+    transform: scale3d(1.05, 0.95, 1);
+  }
+  to {
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+@keyframes swing {
+  20% {
+    transform: rotate3d(0, 0, 1, 15deg);
+  }
+  40% {
+    transform: rotate3d(0, 0, 1, -10deg);
+  }
+  60% {
+    transform: rotate3d(0, 0, 1, 5deg);
+  }
+  80% {
+    transform: rotate3d(0, 0, 1, -5deg);
+  }
+  to {
+    transform: rotate3d(0, 0, 1, 0deg);
+  }
+}
+
+@keyframes tada {
+  from {
+    transform: scale3d(1, 1, 1);
+  }
+  10%,
+  20% {
+    transform: scale3d(0.9, 0.9, 0.9) rotate3d(0, 0, 1, -3deg);
+  }
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: scale3d(1.1, 1.1, 1.1) rotate3d(0, 0, 1, 3deg);
+  }
+  40%,
+  60%,
+  80% {
+    transform: scale3d(1.1, 1.1, 1.1) rotate3d(0, 0, 1, -3deg);
+  }
+  to {
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+/* ================================
+   BACK ANIMATIONS
+   ================================ */
+
+@keyframes backInDown {
+  0% {
+    transform: translateY(-1200px) scale(0.7);
+    opacity: 0.7;
+  }
+  80% {
+    transform: translateY(0px) scale(0.7);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes backInLeft {
+  0% {
+    transform: translateX(-2000px) scale(0.7);
+    opacity: 0.7;
+  }
+  80% {
+    transform: translateX(0px) scale(0.7);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes backInRight {
+  0% {
+    transform: translateX(2000px) scale(0.7);
+    opacity: 0.7;
+  }
+  80% {
+    transform: translateX(0px) scale(0.7);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes backInUp {
+  0% {
+    transform: translateY(1200px) scale(0.7);
+    opacity: 0.7;
+  }
+  80% {
+    transform: translateY(0px) scale(0.7);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ================================
+   ELASTIC ANIMATIONS
+   ================================ */
+
+@keyframes elasticIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  50% {
+    transform: scale3d(1.05, 1.05, 1.05);
+  }
+  70% {
+    transform: scale3d(0.9, 0.9, 0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+@keyframes elasticOut {
+  from {
+    opacity: 1;
+  }
+  20% {
+    transform: scale3d(0.9, 0.9, 0.9);
+  }
+  50%,
+  55% {
+    opacity: 1;
+    transform: scale3d(1.1, 1.1, 1.1);
+  }
+  to {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+}
+
+/* ================================
+   ROLL ANIMATIONS
+   ================================ */
+
+@keyframes rollIn {
+  from {
+    opacity: 0;
+    transform: translate3d(-100%, 0, 0) rotate3d(0, 0, 1, -120deg);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rollOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(100%, 0, 0) rotate3d(0, 0, 1, 120deg);
+  }
+}
+
+/* ================================
+   LIGHTSPEED ANIMATIONS
+   ================================ */
+
+@keyframes lightSpeedInRight {
+  from {
+    transform: translate3d(100%, 0, 0) skewX(-30deg);
+    opacity: 0;
+  }
+  60% {
+    transform: skewX(20deg);
+    opacity: 1;
+  }
+  80% {
+    transform: skewX(-5deg);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes lightSpeedInLeft {
+  from {
+    transform: translate3d(-100%, 0, 0) skewX(30deg);
+    opacity: 0;
+  }
+  60% {
+    transform: skewX(-20deg);
+    opacity: 1;
+  }
+  80% {
+    transform: skewX(5deg);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ================================
+   HINGE ANIMATION
+   ================================ */
+
+@keyframes hinge {
+  0% {
+    transform-origin: top left;
+    animation-timing-function: ease-in-out;
+  }
+  20%,
+  60% {
+    transform: rotate3d(0, 0, 1, 80deg);
+    transform-origin: top left;
+    animation-timing-function: ease-in-out;
+  }
+  40%,
+  80% {
+    transform: rotate3d(0, 0, 1, 60deg);
+    transform-origin: top left;
+    animation-timing-function: ease-in-out;
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, 700px, 0);
+    opacity: 0;
+  }
+}
+
+/* ================================
+   JACK IN THE BOX
+   ================================ */
+
+@keyframes jackInTheBox {
+  from {
+    opacity: 0;
+    transform: scale(0.1) rotate(30deg);
+    transform-origin: center bottom;
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+  70% {
+    transform: rotate(3deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ================================
+   TYPEWRITER EFFECT
+   ================================ */
+
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blinkCursor {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: currentColor;
+  }
+}
+
+/* ================================
+   MORPHING ANIMATIONS
+   ================================ */
+
+@keyframes morphCircleToSquare {
+  0% {
+    border-radius: 50%;
+  }
+  100% {
+    border-radius: 0%;
+  }
+}
+
+@keyframes morphSquareToCircle {
+  0% {
+    border-radius: 0%;
+  }
+  100% {
+    border-radius: 50%;
+  }
+}
+
+/* ================================
+   GLITCH EFFECTS
+   ================================ */
+
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-2px, 2px);
+  }
+  40% {
+    transform: translate(-2px, -2px);
+  }
+  60% {
+    transform: translate(2px, 2px);
+  }
+  80% {
+    transform: translate(2px, -2px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+@keyframes colorShift {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+/* ================================
+   PARTICLE EFFECTS
+   ================================ */
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes drift {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================================
+   EXTENDED ANIMATION CLASSES
+   ================================ */
+
+/* Slide Out animations */
+.slide-out-up {
+  animation: slideOutUp 0.5s ease-in;
+}
+.slide-out-down {
+  animation: slideOutDown 0.5s ease-in;
+}
+.slide-out-left {
+  animation: slideOutLeft 0.5s ease-in;
+}
+.slide-out-right {
+  animation: slideOutRight 0.5s ease-in;
+}
+
+/* Attention seekers */
+.flash {
+  animation: flash 1s infinite;
+}
+.jello {
+  animation: jello 1s;
+}
+.rubber-band {
+  animation: rubberBand 1s;
+}
+.rubber-band-1:hover {
+  animation: rubberBand 1s;
+}
+.swing {
+  animation: swing 1s;
+}
+.swing-1:hover {
+  animation: swing 1s;
+}
+.tada {
+  animation: tada 1s;
+}
+.tada-1:hover {
+  animation: tada 1s;
+}
+
+/* Back animations */
+.back-in-down {
+  animation: backInDown 1s;
+}
+.back-in-left {
+  animation: backInLeft 1s;
+}
+.back-in-right {
+  animation: backInRight 1s;
+}
+.back-in-up {
+  animation: backInUp 1s;
+}
+
+/* Elastic animations */
+.elastic-in {
+  animation: elasticIn 1s;
+}
+.elastic-out {
+  animation: elasticOut 1s;
+}
+
+/* Roll animations */
+.roll-in {
+  animation: rollIn 1s;
+}
+.roll-in-1:hover {
+  animation: rollIn 1s;
+}
+.roll-out {
+  animation: rollOut 1s;
+}
+
+/* Lightspeed animations */
+.lightspeed-in-right {
+  animation: lightSpeedInRight 1s;
+}
+.lightspeed-in-left {
+  animation: lightSpeedInLeft 1s;
+}
+
+/* Special animations */
+.hinge {
+  animation: hinge 2s;
+}
+.hinge-1:hover {
+  animation: hinge 2s;
+}
+.jack-in-the-box {
+  animation: jackInTheBox 1s;
+}
+
+/* Typewriter effect */
+.typewriter {
+  overflow: hidden;
+  border-right: 2px solid;
+  white-space: nowrap;
+  animation: typewriter 3s steps(40, end), blinkCursor 0.75s step-end infinite;
+}
+
+/* Morphing animations */
+.morph-circle-to-square {
+  animation: morphCircleToSquare 1s ease-in-out;
+}
+.morph-square-to-circle {
+  animation: morphSquareToCircle 1s ease-in-out;
+}
+
+/* Glitch effects */
+.glitch {
+  animation: glitch 0.3s infinite;
+}
+.color-shift {
+  animation: colorShift 3s linear infinite;
+}
+
+/* Particle effects */
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+.float:hover {
+  animation-play-state: paused;
+}
+.drift {
+  animation: drift 10s linear infinite;
+}
+
+/* ================================
+   ADVANCED HOVER EFFECTS
+   ================================ */
+
+.hover-bounce:hover {
+  animation: bounce 0.6s;
+}
+
+.hover-pulse:hover {
+  animation: pulse 1s infinite;
+}
+
+.hover-shake:hover {
+  animation: shake 0.5s;
+}
+
+.hover-swing:hover {
+  animation: swing 1s;
+}
+
+.hover-tada:hover {
+  animation: tada 1s;
+}
+
+.hover-jello:hover {
+  animation: jello 1s;
+}
+
+.hover-rubber-band:hover {
+  animation: rubberBand 1s;
+}
+
+.hover-flip:hover {
+  transform: rotateY(180deg);
+  transition: transform 0.6s;
+}
+
+.hover-flip-x:hover {
+  transform: rotateX(180deg);
+  transition: transform 0.6s;
+}
+
+.hover-skew:hover {
+  transform: skew(-10deg);
+  transition: transform 0.3s ease;
+}
+
+.hover-perspective:hover {
+  transform: perspective(1000px) rotateX(10deg);
+  transition: transform 0.3s ease;
+}
+
+.hover-3d:hover {
+  transform: perspective(1000px) rotateX(10deg) rotateY(10deg);
+  transition: transform 0.3s ease;
+}
+
+/* ================================
+   LOADING VARIATIONS
+   ================================ */
+
+.loading-pulse {
+  width: 40px;
+  height: 40px;
+  background: #3b82f6;
+  border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.loading-wave {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(45deg, transparent, #3b82f6, transparent);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.loading-squares {
+  display: inline-block;
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.loading-squares div {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: #3b82f6;
+  animation: loadingSquares 1.2s infinite ease-in-out;
+}
+
+.loading-squares div:nth-child(1) {
+  top: 8px;
+  left: 8px;
+  animation-delay: 0s;
+}
+
+.loading-squares div:nth-child(2) {
+  top: 8px;
+  left: 32px;
+  animation-delay: -0.4s;
+}
+
+.loading-squares div:nth-child(3) {
+  top: 8px;
+  left: 56px;
+  animation-delay: -0.8s;
+}
+
+.loading-squares div:nth-child(4) {
+  top: 32px;
+  left: 8px;
+  animation-delay: -0.4s;
+}
+
+.loading-squares div:nth-child(5) {
+  top: 32px;
+  left: 32px;
+  animation-delay: -0.8s;
+}
+
+.loading-squares div:nth-child(6) {
+  top: 32px;
+  left: 56px;
+  animation-delay: -1.2s;
+}
+
+.loading-squares div:nth-child(7) {
+  top: 56px;
+  left: 8px;
+  animation-delay: -0.8s;
+}
+
+.loading-squares div:nth-child(8) {
+  top: 56px;
+  left: 32px;
+  animation-delay: -1.2s;
+}
+
+.loading-squares div:nth-child(9) {
+  top: 56px;
+  left: 56px;
+  animation-delay: -1.6s;
+}
+
+@keyframes loadingSquares {
+  0%,
+  70%,
+  100% {
+    transform: scale3D(1, 1, 1);
+  }
+  35% {
+    transform: scale3D(0, 0, 1);
+  }
+}
